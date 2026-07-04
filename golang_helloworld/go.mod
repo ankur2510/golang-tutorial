@@ -1,0 +1,3 @@
+module GOLANG_LEARNINGS
+
+go 1.26.4
